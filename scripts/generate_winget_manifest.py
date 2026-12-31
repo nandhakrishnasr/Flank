@@ -35,16 +35,16 @@ def main() -> None:
     url = f'https://github.com/nandhakrishnasr/Flank/releases/download/v{version}/Flank-Setup.exe'
 
     version_yaml = (
-        f"# yaml-language-server: $schema=https://aka.ms/winget-manifest.version.1.6.0.schema.json\n"
+        f"# yaml-language-server: $schema=https://aka.ms/winget-manifest.version.1.28.0.schema.json\n"
         f"PackageIdentifier: {pkg_id}\n"
         f"PackageVersion: {version}\n"
         f"DefaultLocale: en-US\n"
         f"ManifestType: version\n"
-        f"ManifestVersion: 1.6.0\n"
+        f"ManifestVersion: 1.28.0\n"
     )
 
     installer_yaml = (
-        f"# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json\n"
+        f"# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json\n"
         f"PackageIdentifier: {pkg_id}\n"
         f"PackageVersion: {version}\n"
         f"InstallerType: exe\n"
@@ -57,20 +57,22 @@ def main() -> None:
         f"    InstallerUrl: {url}\n"
         f"    InstallerSha256: {sha256}\n"
         f"ManifestType: installer\n"
-        f"ManifestVersion: 1.6.0\n"
+        f"ManifestVersion: 1.28.0\n"
     )
 
     locale_yaml = (
-        f"# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json\n"
+        f"# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json\n"
         f"PackageIdentifier: {pkg_id}\n"
         f"PackageVersion: {version}\n"
         f"PackageLocale: en-US\n"
         f"Publisher: Nandha Krishna\n"
         f"PublisherUrl: https://github.com/nandhakrishnasr\n"
         f"PublisherSupportUrl: https://github.com/nandhakrishnasr/Flank/issues\n"
+        f"PrivacyUrl: https://github.com/nandhakrishnasr/Flank/blob/master/PRIVACY.md\n"
         f"PackageName: Flank\n"
         f"PackageUrl: https://github.com/nandhakrishnasr/Flank\n"
         f"License: MIT\n"
+        f"LicenseUrl: https://github.com/nandhakrishnasr/Flank/blob/master/LICENSE\n"
         f"ShortDescription: A second dock for Windows with pinned apps, clipboard history, and 22 live interactive widgets.\n"
         f"Tags:\n"
         f"  - dock\n"
@@ -79,7 +81,7 @@ def main() -> None:
         f"  - widgets\n"
         f"  - windows-11\n"
         f"ManifestType: defaultLocale\n"
-        f"ManifestVersion: 1.6.0\n"
+        f"ManifestVersion: 1.28.0\n"
     )
 
     with open(os.path.join(out_dir, f'{pkg_id}.yaml'), 'w', encoding='utf-8') as f:
